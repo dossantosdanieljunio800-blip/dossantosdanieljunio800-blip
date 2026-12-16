@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 320" width="820" height="320">
+<style>.s{animation:p 3s infinite}@keyframes p{50%{opacity:.2}}
+.tail{transform-origin:200px 262px;animation:t 3s ease-in-out infinite}@keyframes t{50%{transform:rotate(14deg)}}
+.eye{transform-box:fill-box;transform-origin:center;animation:b 5s infinite}@keyframes b{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+.c{animation:p 1s steps(1) infinite}</style>
+<rect width="820" height="320" rx="18" fill="#1f1d2e"/>
+<rect x="660" y="28" width="135" height="210" rx="12" fill="#2b3157" stroke="#c4a484" stroke-width="8"/>
+<path d="M727 28V238M660 133H795" stroke="#c4a484" stroke-width="5"/>
+<circle cx="763" cy="75" r="20" fill="#f6e7b0"/><circle class="s" style="animation-delay:0.7s" cx="685" cy="132" r="1.8" fill="#fff"/><circle class="s" style="animation-delay:1.2s" cx="691" cy="51" r="1.8" fill="#fff"/><circle class="s" style="animation-delay:0.2s" cx="723" cy="110" r="1.8" fill="#fff"/><circle class="s" style="animation-delay:2.8s" cx="774" cy="137" r="1.8" fill="#fff"/><circle class="s" style="animation-delay:0.2s" cx="738" cy="108" r="1.8" fill="#fff"/><circle class="s" style="animation-delay:1.1s" cx="771" cy="62" r="1.8" fill="#fff"/><circle class="s" style="animation-delay:2.5s" cx="705" cy="67" r="1.8" fill="#fff"/><circle class="s" style="animation-delay:2.8s" cx="675" cy="146" r="1.8" fill="#fff"/><circle class="s" style="animation-delay:1.9s" cx="705" cy="142" r="1.8" fill="#fff"/><circle class="s" style="animation-delay:0.8s" cx="693" cy="79" r="1.8" fill="#fff"/><circle class="s" style="animation-delay:0.9s" cx="783" cy="133" r="1.8" fill="#fff"/><circle class="s" style="animation-delay:2.9s" cx="780" cy="87" r="1.8" fill="#fff"/><circle class="s" style="animation-delay:0.3s" cx="749" cy="83" r="1.8" fill="#fff"/><circle class="s" style="animation-delay:2.0s" cx="736" cy="71" r="1.8" fill="#fff"/>
+<rect y="265" width="820" height="55" fill="#8a5a44"/>
+<path class="tail" d="M200 262C255 268 278 232 262 196" fill="none" stroke="#0d0c12" stroke-width="19" stroke-linecap="round"/>
+<path d="M95 266C92 200 115 165 150 165S208 200 205 266Z" fill="#0d0c12"/>
+<path d="M102 112L98 52L137 82ZM198 112L202 52L163 82Z" fill="#0d0c12"/>
+<ellipse cx="150" cy="125" rx="60" ry="52" fill="#0d0c12"/>
+<g class="eye"><ellipse cx="128" cy="120" rx="11" ry="12" fill="#b8e066"/><ellipse cx="128" cy="120" rx="3" ry="10" fill="#111"/></g>
+<g class="eye"><ellipse cx="172" cy="120" rx="11" ry="12" fill="#b8e066"/><ellipse cx="172" cy="120" rx="3" ry="10" fill="#111"/></g>
+<path d="M145 140h10l-5 6Z" fill="#f4a6b0"/>
+<path d="M115 142L72 136M115 150L75 158M185 142L228 136M185 150L225 158" stroke="#aaa" stroke-width="1.5"/>
+<path d="M112 168Q150 188 188 168" fill="none" stroke="#e0654f" stroke-width="9"/><circle cx="150" cy="186" r="9" fill="#f2c14e"/>
+<ellipse cx="128" cy="264" rx="17" ry="9" fill="#211f2b"/><ellipse cx="172" cy="264" rx="17" ry="9" fill="#211f2b"/>
+<rect x="300" y="172" width="180" height="90" rx="8" fill="#15141f" stroke="#777b95" stroke-width="4"/><rect x="318" y="190" width="50" height="7" rx="3" fill="#ff9e64"/><rect x="376" y="190" width="70" height="7" rx="3" fill="#9ece6a"/><rect x="334" y="206" width="90" height="7" rx="3" fill="#7aa2f7"/><rect x="334" y="222" width="40" height="7" rx="3" fill="#bb9af7"/><rect x="382" y="222" width="55" height="7" rx="3" fill="#9ece6a"/><rect x="318" y="238" width="60" height="7" rx="3" fill="#7aa2f7"/>
+<rect class="c" x="386" y="236" width="6" height="11" fill="#fff"/><rect x="282" y="261" width="216" height="9" rx="4" fill="#a9abc0"/>
+<path d="M505 226h34v30q0 9-9 9h-16q-9 0-9-9Z" fill="#e0654f"/>
+<g font-family="Verdana,sans-serif" fill="#f5efe6"><text x="260" y="75" font-size="30" font-weight="bold">Oi, eu sou o Daniel</text><text x="262" y="108" font-size="15" fill="#c9c3d9">programando com calma, um bug de cada vez</text></g>
+<style>.y{animation:r 6s ease-in-out infinite alternate}@keyframes r{to{transform:translateX(90px)}}
+.sp{transform-box:fill-box;transform-origin:center;animation:sp 6s ease-in-out infinite alternate}@keyframes sp{to{transform:rotate(360deg)}}
+.v{animation:v 3s ease-in infinite}@keyframes v{from{transform:translateY(8px);opacity:0}40%{opacity:.8}to{transform:translateY(-22px);opacity:0}}
+.m{animation:m 7s linear infinite}@keyframes m{0%{transform:translate(0,0);opacity:1}15%,100%{transform:translate(-70px,35px);opacity:0}}</style>
+<path class="m" d="M770 140l18-9" stroke="#fff" stroke-width="2"/>
+<path class="v" d="M515 218q-8-10 0-18t0-18M530 218q-8-10 0-18" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+<g transform="translate(0,25)"><g fill="#c4a484"><rect x="270" y="135" width="150" height="6"/></g>
+<rect x="282" y="100" width="12" height="35" fill="#7aa2f7"/><rect x="297" y="94" width="14" height="41" fill="#e0654f"/><rect x="314" y="105" width="11" height="30" fill="#9ece6a"/>
+<path d="M385 135l-5-20h28l-5 20Z" fill="#c4704f"/><path d="M394 115q-22-8-18-24q18 4 18 24q0-24 18-28q6 20-18 28" fill="#7fb069"/></g>
+<path d="M610 265V190l-28-22" fill="none" stroke="#a9abc0" stroke-width="5"/><path d="M560 185l18-30 24 18Z" fill="#f2c14e"/><path d="M560 185L520 262h105L602 173Z" fill="#f6e7b0" opacity=".12"/>
+<g class="y"><g class="sp"><circle cx="640" cy="290" r="20" fill="#e0654f"/><path d="M623 281q18 2 30 20M622 292q14 0 22 16M633 272q18 6 25 24" fill="none" stroke="#ffb4a2" stroke-width="2"/></g></g>
+</svg>
